@@ -1,7 +1,7 @@
 {
   "packages": {
     ".": {
-      "package-name": "@trogonstack/aipm",
+      "component": "@trogonstack/aipm",
       "release-type": "node",
       "changelog-path": "CHANGELOG.md",
       "bump-minor-pre-major": false,
@@ -19,5 +19,7 @@
   "release-search-depth": 10,
   "draft": false,
   "prerelease": false,
-  "include-component-in-tag": false
+  "include-component-in-tag": true,
+  "include-v-in-tag": true,
+  "tag-separator": "@"
 }
