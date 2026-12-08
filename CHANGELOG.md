@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1](https://github.com/TrogonStack/aipm/compare/@trogonstack/aipm@v0.5.0...@trogonstack/aipm@v0.5.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** give the Releaser key step its project ([#48](https://github.com/TrogonStack/aipm/issues/48)) ([c69ff49](https://github.com/TrogonStack/aipm/commit/c69ff4924f2156534dd2991e61cec4c3805b6356))
+* **ci:** run the pull request title check on pull_request ([#51](https://github.com/TrogonStack/aipm/issues/51)) ([c5c431e](https://github.com/TrogonStack/aipm/commit/c5c431e8c8f5311c8263228b09fb9bb0188cb9f5))
+
 ## [0.5.0](https://github.com/TrogonStack/aipm/compare/v0.4.5...v0.5.0) (2025-12-18)
 
 
